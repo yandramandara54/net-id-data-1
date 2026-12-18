@@ -1,0 +1,28 @@
+{
+  "title": "net-id",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Up OK Down OK.mp4",
+  "segmentTime": 3,
+  "subtitles": [
+    {
+      "id": "indonesian_original_forced",
+      "lang": "id",
+      "label": "Indonesia (Original Forced)",
+      "file": "subs/indonesian_original_forced.vtt",
+      "sourceFile": "Up OK Down OK.Indonesian [Original] (forced).srt",
+      "cues": 34,
+      "default": true
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "Up OK Down OK.English.srt",
+      "cues": 997,
+      "default": false
+    }
+  ],
+  "createdAt": "2026-12-18T10:33:22Z"
+}
